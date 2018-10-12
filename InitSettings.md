@@ -1,5 +1,3 @@
-# Initilization settings for `FaceJS.init` 
-
 When you call FaceJS.init, you can specify some initilization parameters for your convenience, all options are able to set later on as well.
 
 ## `canvas` : string
