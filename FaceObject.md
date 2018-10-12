@@ -1,5 +1,3 @@
-# FaceObject
-
 The FaceObject gives you access to all the render, color and texture options of one of the objects in a scene.
 
 They are accessible via the `objects` array of a `FaceContainer`, once a scene is loaded.
