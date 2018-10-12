@@ -1,5 +1,3 @@
-# FaceContainer object 
-
 The FaceContainer object is provided via the property `canvas.container` of a binded canvas, or as a result of `FaceJS.getContainer(elem)`. See [FaceJS](FaceJS.md) for more info.
 
 General properties
