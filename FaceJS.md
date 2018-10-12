@@ -1,5 +1,3 @@
-# FaceJS object 
-
 Your entry point is the `FaceJS` object which has the following properties and methods:
 
 - `isSupported` 
