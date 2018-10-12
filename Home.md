@@ -38,7 +38,7 @@ And you have just rendered your first picario scene in the browser!
 
 ## Read more..
 
-A good starting point is the [FaceJS](FaceJS.md) page, this will guide you to all the options and possibilities. Another option is to look at our samples. They are plain html files, with all the javascript inside. Take a look at: <TODO SAMPLE URL>. 
+A good starting point is the [FaceJS](FaceJS) page, this will guide you to all the options and possibilities. Another option is to look at our samples. They are plain html files, with all the javascript inside. Take a look at: <TODO SAMPLE URL>. 
 
 
 ## Comparison XPO Render API vs FaceJS 
