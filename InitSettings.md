@@ -14,7 +14,7 @@ Your default setting of the autorender property when binding a FaceContainer. Th
 
 ## `highlightColor` : number
 
-The color, provide as number, used to highlight objects. See [FaceObject](FaceObject.md) for more information about highlighting.
+The color, provide as number, used to highlight objects. See [FaceObject](FaceObject) for more information about highlighting.
 
 Provide colors as hex notation. For example: `0xFF203040` which is in the 0xAARRGGBB layout, where AA, RR, GG and BB are the color components in hex. During highlighting, you probably wish for a semi-transparant color using the AA somewhere around 0xA0. 
 
