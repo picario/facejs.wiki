@@ -32,7 +32,7 @@ Return: *Promise< void >*
 
 `settings` : *object* (optional)
 
-- Object with settings as descripted in [Initaliazation settings](InitSettings.md)  
+- Object with settings as descripted in [Initaliazation settings](InitSettings)  
 
 ### Samples 
 
@@ -65,13 +65,13 @@ Using .then()
     
 ## `FaceJS.getContainer( elem ) : FaceContainer`
 
-If called the first time, it will initialize a canvas for FaceJS rendering. The canvas element is extended with a `container` property holding a `FaceContainer` object to interact with the canvas. The same container is also returned as a result of `getContainer` , giving you two options to interact further. See [FaceContainer](FaceContainer.md) for more info. 
+If called the first time, it will initialize a canvas for FaceJS rendering. The canvas element is extended with a `container` property holding a `FaceContainer` object to interact with the canvas. The same container is also returned as a result of `getContainer` , giving you two options to interact further. See [FaceContainer](FaceContainer) for more info. 
 
 return : *an new or existing instance of a `FaceContainer`* 
 
 `elem` : *string* or *CanvasElement* 
 
-Elem can be either a string of the DOM id property of a CanvasElement or the actual CanvasElement itself. During initialization (the first call), the width and/or height property of the canvas is read. After binding, you should **not** set the width and height property of the canvas directly anymore. See [Sizing](sizing.md) for more info. 
+Elem can be either a string of the DOM id property of a CanvasElement or the actual CanvasElement itself. During initialization (the first call), the width and/or height property of the canvas is read. After binding, you should **not** set the width and height property of the canvas directly anymore. See [Sizing](sizing) for more info. 
 
 
 ### Samples
