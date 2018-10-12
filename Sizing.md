@@ -1,5 +1,3 @@
-# Sizes
-
 Dimension of the scene and canvas can be tricky. Please read carefully.
 
 ## Scene size and canvas size
