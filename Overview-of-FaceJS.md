@@ -1,7 +1,7 @@
 
-1 FaceJS -> multiple FaceContainers
-1 FaceContainer -> multiple FaceObjects
-1 FaceObjects -> color or a texture or text (FaceText)
+- 1 FaceJS -> multiple FaceContainers
+- 1 FaceContainer -> multiple FaceObjects
+- 1 FaceObjects -> color or a texture or text (FaceText)
 
 ## FaceJS
 - main entry
