@@ -12,6 +12,7 @@ Methods
 - `clear()`
 - `setColorByArgb(a,r,g,b)`
 - `setColorByNumber(color)`
+- 'setText(text)`
 - `loadTextureFromXpo(reference)`
 - `loadTextureFromUrl(url)`
 - `loadTextureFromElem(elem)`
@@ -71,6 +72,12 @@ The alpha (a), red (r), green (g) and blue (b) components are expected to be bet
 
 Apply a color on this object based a colornumber.
 The format is ARGB, for example: 0xFF0000C0 results in a opaque blue color.
+
+## `setText(text:string) : FaceText'
+
+Set some text as a texture on this object.
+Returns a FaceText object for further manipulation of the text.
+See (FaceText)[facetext.md] for more information.
 
 ## `loadTextureFromXpo(reference) : Promise`
 
