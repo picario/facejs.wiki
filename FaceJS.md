@@ -30,7 +30,7 @@ Return: *Promise< void >*
 
 `settings` : *object* (optional)
 
-- Object with settings as descripted in [Initaliazation settings](InitSettings)  
+- Object with settings as descripted in [Initialization settings](InitSettings)  
 
 ### Samples 
 
