@@ -79,6 +79,14 @@ Set some text as a texture on this object.
 Returns a FaceText object for further manipulation of the text.
 See [FaceText](facetext.md) for more information.
 
+### Example
+
+```javascript
+    container.objects[0].sizeMode=4; //set to SurfaceFit
+    let ft = container.objects[0].setText("Hello world");
+    ft.font = "New Courier";
+```
+
 ## `loadTextureFromXpo(reference) : Promise`
 
 Loads a texture from your xpo environment by it's reference id and uses the render settings as found in xpo.
