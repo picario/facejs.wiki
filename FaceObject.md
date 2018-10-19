@@ -29,6 +29,9 @@ Texture properties
 - `width`
 - `height`
 - `transformation`
+- `offsetX`
+- `offsetY`
+- `rotation`
 
 Sizing
 
@@ -177,7 +180,7 @@ If you provide a value<0 , this is seen as 0 and >1 is seen as 1.
 `repeat` : boolean. repeat the texture or not.
 
 `width` and `height`
-These are sizes in mm, indicating how big the texture is wrapped around the object.
+These are sizes in mm, indicating how big the texture is wrapped on the object. See sizeMode for automatic set these properties. Or use the surfaceWidth / surfaceHeight to determine these paramaters.
 
 `transformation`
 A number (enum) with the following settings
@@ -189,6 +192,15 @@ A number (enum) with the following settings
 - FlipX = 5,
 - FlipX90L = 6,
 - FlipX90R = 7
+
+
+`offsetX` and `offsetY` 
+
+Relative coordinates on the surface plane. Values between -1.0 and 1.0 are allowed. Useful when you need to place an texture without repeat (for example logo's) onto a surface. In case you use a repeatable texture, use the placingPointX and placingPointY instead.
+
+`rotation` 
+
+Free rotation of the texture. Values in degrees, between 0 and 360.
 
 ## Sizing properties
 
