@@ -56,7 +56,7 @@ Both Picario's library give high quality renders, but they differ in purpose. To
     - FaceJS will have an initialization time. 
     - XPO Render API will respond immediatly on requests.
 - Data tranfers
-    - FaceJS needs around 1.3 Mb to download it's engine. 
+    - FaceJS needs around 800 Kb to download it's engine. 
     - XPO Render API needs to download an image on every render.
     - Rule of thumb: whenever you need more then 5-10 renders of a scene, FaceJS will be more efficient in terms of DataTransfer size. 
 - Interactive
